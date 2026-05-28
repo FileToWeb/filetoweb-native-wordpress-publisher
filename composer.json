@@ -1,0 +1,29 @@
+{
+  "name": "filetoweb/filetoweb-native-wordpress-publisher",
+  "description": "Optional WordPress add-on that creates reviewed native WordPress/SiteOrigin pages from ready FileToWeb documents.",
+  "type": "wordpress-plugin",
+  "keywords": [
+    "wordpress",
+    "filetoweb",
+    "pdf",
+    "accessibility",
+    "siteorigin"
+  ],
+  "homepage": "https://filetoweb.com",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "FileToWeb",
+      "homepage": "https://filetoweb.com"
+    }
+  ],
+  "require": {
+    "composer/installers": "~1.0.0",
+    "php": ">=7.4"
+  },
+  "config": {
+    "allow-plugins": {
+      "composer/installers": true
+    }
+  }
+}
